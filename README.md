@@ -111,8 +111,8 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KristofersSondors/KristofersSondors/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KristofersSondors/KristofersSondors/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/KristofersSondors/KristofersSondors/output/github-contribution-grid-snake.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
+    <img alt="Contribution Snake" src="./assets/snake-light.svg" width="100%">
   </picture>
 </p>
