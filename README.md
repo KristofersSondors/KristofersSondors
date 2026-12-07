@@ -84,6 +84,14 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
 
 <br/>
 
+### Currently Exploring
+
+- Writing my **Bachelor's thesis**
+- Studying **Machine Learning** and practical local AI models
+- Shipping small, fast desktop & mobile tools that solve everyday annoyances
+
+<br/>
+
 ### Stack
 
 <p>
