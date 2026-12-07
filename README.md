@@ -102,6 +102,19 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
 
 <br/>
 
+### Listening
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=kitovartsargs&redirect=true">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=kitovartsargs&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=true&bar_color_cover=true&hide_remaster=true">
+      <img alt="Spotify Now Playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=kitovartsargs&cover_image=true&theme=novatorem&show_offline=true&background_color=ffffff&interchange=true&bar_color_cover=true&hide_remaster=true" />
+    </picture>
+  </a>
+</p>
+
+<br/>
+
 ### Activity
 
 <p align="center">
