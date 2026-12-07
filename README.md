@@ -6,6 +6,13 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&width=620&lines=Building+minimal%2C+local-first+desktop+apps.;Python+%C2%B7+Electron+%C2%B7+FastAPI+%C2%B7+Flutter;Crafted+in+R%C4%ABga%2C+Latvia.">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=0A0A0A&center=true&vCenter=true&width=620&lines=Building+minimal%2C+local-first+desktop+apps.;Python+%C2%B7+Electron+%C2%B7+FastAPI+%C2%B7+Flutter;Crafted+in+R%C4%ABga%2C+Latvia." />
+  </picture>
+</p>
+
 <br/>
 
 ### Minimal Local-First Desktop Suite
@@ -97,5 +104,15 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KristofersSondors&layout=compact&hide_border=true&bg_color=0d1117&title_color=f0f6fc&text_color=8b949e">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KristofersSondors&layout=compact&hide_border=true&bg_color=ffffff&title_color=0a0a0a&text_color=52525b" alt="Top Languages" height="165" />
+  </picture>
+</p>
+
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KristofersSondors/KristofersSondors/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KristofersSondors/KristofersSondors/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/KristofersSondors/KristofersSondors/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
 </p>
