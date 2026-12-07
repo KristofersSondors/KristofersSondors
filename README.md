@@ -80,6 +80,18 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
       <code>Python</code> <code>pywebview</code> <code>RSS</code>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/linija.png" width="42" alt="Līnija"/>
+    </td>
+    <td>
+      <a href="https://github.com/KristofersSondors/linija"><strong>Līnija</strong></a> <sub><em>(Line)</em></sub><br/>
+      Chrome &amp; Edge Manifest V3 extension for Figma-style pixel distance measurements, box model inspection, CSS copy, and page palette extraction.
+    </td>
+    <td align="right" width="160">
+      <code>Chrome MV3</code> <code>Shadow DOM</code>
+    </td>
+  </tr>
 </table>
 
 <br/>
