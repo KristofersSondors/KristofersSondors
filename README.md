@@ -98,19 +98,6 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KristofersSondors&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f0f6fc&text_color=8b949e&icon_color=f0f6fc">
-    <img src="https://github-readme-stats.vercel.app/api?username=KristofersSondors&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0a0a0a&text_color=52525b&icon_color=0a0a0a" alt="GitHub Stats" height="165" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KristofersSondors&layout=compact&hide_border=true&bg_color=0d1117&title_color=f0f6fc&text_color=8b949e">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KristofersSondors&layout=compact&hide_border=true&bg_color=ffffff&title_color=0a0a0a&text_color=52525b" alt="Top Languages" height="165" />
-  </picture>
-</p>
-
-<br/>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
     <img alt="Contribution Snake" src="./assets/snake-light.svg" width="100%">
