@@ -8,8 +8,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&width=620&lines=Building+minimal%2C+local-first+desktop+apps.;Python+%C2%B7+Electron+%C2%B7+FastAPI+%C2%B7+Flutter;Crafted+in+R%C4%ABga%2C+Latvia.">
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=0A0A0A&center=true&vCenter=true&width=620&lines=Building+minimal%2C+local-first+desktop+apps.;Python+%C2%B7+Electron+%C2%B7+FastAPI+%C2%B7+Flutter;Crafted+in+R%C4%ABga%2C+Latvia." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&width=520&lines=Located+in+R%C4%ABga%2C+Latvia.;Building+tools+for+myself.">
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1100&color=0A0A0A&center=true&vCenter=true&width=520&lines=Located+in+R%C4%ABga%2C+Latvia.;Building+tools+for+myself." />
   </picture>
 </p>
 
