@@ -92,7 +92,28 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
       <code>Chrome MV3</code> <code>Shadow DOM</code>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/pulss.png" width="42" alt="Pulss"/>
+    </td>
+    <td>
+      <a href="https://github.com/KristofersSondors/pulss"><strong>Pulss</strong></a> <sub><em>(Pulse)</em></sub><br/>
+      ~670 KB native Rust terminal dashboard for live CPU/RAM and open localhost dev ports with instant search and 1-keystroke process kill.
+    </td>
+    <td align="right" width="160">
+      <code>Rust</code> <code>Ratatui</code> <code>CLI</code>
+    </td>
+  </tr>
 </table>
+
+<br/>
+
+### Open Source
+
+- **[shadcn-ui/ui](https://github.com/shadcn-ui/ui)** — [PR #13073](https://github.com/shadcn-ui/ui/pull/13073) (fix `ui-sdk` Accordion close flicker) · [PR #13074](https://github.com/shadcn-ui/ui/pull/13074) (fix `ui-sdk` & `base` Tooltip transition flash)
+- **[actualbudget/actual](https://github.com/actualbudget/actual)** — [PR #9901](https://github.com/actualbudget/actual/pull/9901) (Enable Banking `1970-01-01` `booking_date` fallback + unit tests)
+- **[streamlit/streamlit](https://github.com/streamlit/streamlit)** — [Fix for #18180](https://github.com/streamlit/streamlit/issues/18180#issuecomment-7519452530) (preserve completed full-run deltas on fragment queue clear)
+- **[gradio-app/gradio](https://github.com/gradio-app/gradio)** — [Fix for #14124](https://github.com/gradio-app/gradio/issues/14124#issuecomment-7518695686) (isolate `contextvars` across long-lived queue worker tasks)
 
 <br/>
 
@@ -100,7 +121,7 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
 
 - Writing my **Bachelor's thesis**
 - Studying **Machine Learning** and practical local AI models
-- Shipping small, fast desktop & mobile tools that solve everyday annoyances
+- Building fast local-first desktop & systems tools in **Rust**, **TypeScript**, and **Python**
 
 <br/>
 
@@ -108,7 +129,7 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,flutter,dart,electron,fastapi,nodejs,sqlite,html,css,git&perline=12" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=rust,py,js,ts,flutter,dart,electron,fastapi,nodejs,sqlite,html,css,git&perline=13" alt="Tech Stack" />
   </a>
 </p>
 
