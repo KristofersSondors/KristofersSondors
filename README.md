@@ -98,10 +98,10 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
     </td>
     <td>
       <a href="https://github.com/KristofersSondors/pulss"><strong>Pulss</strong></a> <sub><em>(Pulse)</em></sub><br/>
-      ~670 KB native Rust terminal dashboard for live CPU/RAM and open localhost dev ports with instant search and 1-keystroke process kill.
+      ~812 KB native Rust desktop app for live CPU/RAM and open localhost dev ports with instant search and 1-click process kill.
     </td>
     <td align="right" width="160">
-      <code>Rust</code> <code>Ratatui</code> <code>CLI</code>
+      <code>Rust</code> <code>WebView2</code> <code>Desktop</code>
     </td>
   </tr>
 </table>
