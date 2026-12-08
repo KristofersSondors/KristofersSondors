@@ -13,6 +13,18 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://kristofers-sondors.kristofers-sondors.workers.dev">Website ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://beminas.com">Beminas ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://search.beminas.com">Beminas Search ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/kristofers-sondors-9916a5243/">LinkedIn ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/kristofers.sondors">Instagram ↗</a>
+</p>
+
 <br/>
 
 ### Minimal Local-First Desktop Suite
