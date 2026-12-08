@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kristofers-sondors.kristofers-sondors.workers.dev">Website ↗</a>
+  <a href="https://kristoferss.lv">kristoferss.lv ↗</a>
   &nbsp;·&nbsp;
   <a href="https://beminas.com">Beminas ↗</a>
   &nbsp;·&nbsp;
