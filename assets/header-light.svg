@@ -22,7 +22,7 @@
     Full-stack developer that just builds shit he needs.
   </text>
 
-  <!-- Minimalist geometric suite motif on the right (7 apps: 4 over 3) -->
+  <!-- Minimalist geometric suite motif on the right (8 apps: 4 over 4) -->
   <g transform="translate(654, 62)">
     <!-- Kadrs dot -->
     <rect x="0" y="0" width="32" height="32" rx="8" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.5"/>
@@ -44,18 +44,23 @@
     <line x1="151" y1="19" x2="155" y2="23" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
 
     <!-- Rīts sunrise -->
-    <rect x="22" y="44" width="32" height="32" rx="8" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.5"/>
-    <path d="M31 62 A7 7 0 0 1 45 62 Z" fill="#F59E0B"/>
-    <line x1="29" y1="63" x2="47" y2="63" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+    <rect x="0" y="44" width="32" height="32" rx="8" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.5"/>
+    <path d="M9 62 A7 7 0 0 1 23 62 Z" fill="#F59E0B"/>
+    <line x1="7" y1="63" x2="25" y2="63" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
 
     <!-- Līnija ruler -->
-    <rect x="66" y="44" width="32" height="32" rx="8" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.5"/>
-    <line x1="74" y1="60" x2="90" y2="60" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
-    <line x1="74" y1="56" x2="74" y2="64" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
-    <line x1="90" y1="56" x2="90" y2="64" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+    <rect x="44" y="44" width="32" height="32" rx="8" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.5"/>
+    <line x1="52" y1="60" x2="68" y2="60" stroke="#F43F5E" stroke-width="2" stroke-linecap="round"/>
+    <line x1="52" y1="56" x2="52" y2="64" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
+    <line x1="68" y1="56" x2="68" y2="64" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/>
 
     <!-- Pulss heartbeat -->
-    <rect x="110" y="44" width="32" height="32" rx="8" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.5"/>
-    <polyline points="116,60 121,60 123.5,56 126,65 129,53 131.5,62 133.5,60 136,60" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="88" y="44" width="32" height="32" rx="8" fill="#FAFAFA" stroke="#E5E7EB" stroke-width="1.5"/>
+    <polyline points="94,60 99,60 101.5,56 104,65 107,53 109.5,62 111.5,60 114,60" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Fluxion arc -->
+    <rect x="132" y="44" width="32" height="32" rx="8" fill="#184A3B" stroke="#E5E7EB" stroke-width="1.5"/>
+    <path d="M142 60 A6 6 0 1 1 148 66" stroke="#FBEA3B" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <circle cx="148" cy="60" r="2.2" fill="#FBEA3B"/>
   </g>
 </svg>
