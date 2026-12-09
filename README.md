@@ -134,10 +134,11 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
 
 ### Open Source
 
-- **[shadcn-ui/ui](https://github.com/shadcn-ui/ui)** — [PR #13073](https://github.com/shadcn-ui/ui/pull/13073) (fix `ui-sdk` Accordion close flicker) · [PR #13074](https://github.com/shadcn-ui/ui/pull/13074) (fix `ui-sdk` & `base` Tooltip transition flash)
-- **[actualbudget/actual](https://github.com/actualbudget/actual)** — [PR #9901](https://github.com/actualbudget/actual/pull/9901) (Enable Banking `1970-01-01` `booking_date` fallback + unit tests)
-- **[streamlit/streamlit](https://github.com/streamlit/streamlit)** — [Fix for #18180](https://github.com/streamlit/streamlit/issues/18180#issuecomment-7519452530) (preserve completed full-run deltas on fragment queue clear)
-- **[gradio-app/gradio](https://github.com/gradio-app/gradio)** — [Fix for #14124](https://github.com/gradio-app/gradio/issues/14124#issuecomment-7518695686) (isolate `contextvars` across long-lived queue worker tasks)
+- **[nuxt/nuxt](https://github.com/nuxt/nuxt)** · [PR #37468](https://github.com/nuxt/nuxt/pull/37468) *(merged)*: traverse nested `page.children` for `.server.vue` page islands
+- **[actualbudget/actual](https://github.com/actualbudget/actual)** · [PR #9901](https://github.com/actualbudget/actual/pull/9901) *(merged)*: Enable Banking `1970-01-01` `booking_date` fallback + unit tests
+- **[shadcn-ui/ui](https://github.com/shadcn-ui/ui)** · [PR #13073](https://github.com/shadcn-ui/ui/pull/13073) & [PR #13074](https://github.com/shadcn-ui/ui/pull/13074): fix `ui-sdk` Accordion close flicker & Tooltip transition flash
+- **[streamlit/streamlit](https://github.com/streamlit/streamlit)** · [Fix for #18180](https://github.com/streamlit/streamlit/issues/18180#issuecomment-7519452530): preserve completed full-run deltas on fragment queue clear
+- **[gradio-app/gradio](https://github.com/gradio-app/gradio)** · [Fix for #14124](https://github.com/gradio-app/gradio/issues/14124#issuecomment-7518695686): isolate `contextvars` across long-lived queue worker tasks
 
 <br/>
 
