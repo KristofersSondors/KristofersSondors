@@ -44,6 +44,18 @@ Reusable agent skills and zero-dependency developer CLIs for Claude Code, Cursor
       <code>Node.js</code> <code>Agent Skill</code> <code>GEO</code>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/site-check.svg" width="42" alt="site-check"/>
+    </td>
+    <td>
+      <a href="https://github.com/KristofersSondors/site-check"><strong>site-check</strong></a> <sub><em>(Agent Skill + CLI)</em></sub><br/>
+      10-pillar live website security, TLS, DNS/email auth (SPF/DKIM/DMARC/CAA), performance, broken links, a11y, and launch-readiness auditor with config generators &amp; HTML/PDF reports.
+    </td>
+    <td align="right" width="160">
+      <code>Node.js</code> <code>Agent Skill</code> <code>Security</code>
+    </td>
+  </tr>
 </table>
 
 <br/>
