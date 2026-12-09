@@ -116,6 +116,18 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
       <code>Rust</code> <code>WebView2</code> <code>Desktop</code>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/fluxion.png" width="42" alt="Fluxion"/>
+    </td>
+    <td>
+      <a href="https://github.com/KristofersSondors/Fluxion"><strong>Fluxion</strong></a> <sub><em>(1st Place, FinQuest Coopetition 2026)</em></sub><br/>
+      Dynamic 3rd pillar pension prototype built for INDEXO that calculates tailored salary day contributions from monthly income and spending.
+    </td>
+    <td align="right" width="160">
+      <code>React</code> <code>Fintech</code> <code>INDEXO</code>
+    </td>
+  </tr>
 </table>
 
 <br/>
