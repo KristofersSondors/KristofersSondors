@@ -27,11 +27,89 @@
 
 <br/>
 
-### Minimal Local-First Desktop Suite
+### AI Skills & CLI
 
-A personal collection of fast, privacy-first Windows apps designed with a pure, distraction-free aesthetic — all named after simple Latvian words.
+Reusable agent skills and zero-dependency developer CLIs for Claude Code, Cursor, Codex, and Antigravity.
 
 <table>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/geo-check.svg" width="42" alt="geo-check"/>
+    </td>
+    <td>
+      <a href="https://github.com/KristofersSondors/geo-check"><strong>geo-check</strong></a> <sub><em>(Agent Skill + CLI)</em></sub><br/>
+      10-pillar Generative Engine Optimization (GEO) &amp; AI search auditor (ChatGPT, Perplexity, Claude, Gemini) with competitor comparison, starter generators, and print-ready HTML/PDF reports.
+    </td>
+    <td align="right" width="160">
+      <code>Node.js</code> <code>Agent Skill</code> <code>GEO</code>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### Platforms & Web
+
+Live web platforms and hackathon builds.
+
+<table>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/beminas.svg" width="42" alt="Beminas"/>
+    </td>
+    <td>
+      <a href="https://beminas.com"><strong>Beminas</strong></a> <sub><em>(Co-founder)</em></sub><br/>
+      Web platform and digital products company based in Latvia.
+    </td>
+    <td align="right" width="160">
+      <code>Live Platform</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/beminas-search.svg" width="42" alt="Beminas Search"/>
+    </td>
+    <td>
+      <a href="https://search.beminas.com"><strong>Beminas Search</strong></a> <sub><em>(Product)</em></sub><br/>
+      AI search visibility and discovery platform built under Beminas.
+    </td>
+    <td align="right" width="160">
+      <code>Live Platform</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/fluxion.png" width="42" alt="Fluxion"/>
+    </td>
+    <td>
+      <a href="https://github.com/KristofersSondors/Fluxion"><strong>Fluxion</strong></a> <sub><em>(1st Place, FinQuest Coopetition 2026)</em></sub><br/>
+      Dynamic 3rd pillar pension prototype built for INDEXO that calculates tailored salary day contributions from monthly income and spending.
+    </td>
+    <td align="right" width="160">
+      <code>React</code> <code>Fintech</code> <code>INDEXO</code>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### Local-First Desktop & Browser Tools
+
+A personal collection of fast, privacy-first Windows apps and browser utilities named after simple Latvian words.
+
+<table>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/pulss.png" width="42" alt="Pulss"/>
+    </td>
+    <td>
+      <a href="https://github.com/KristofersSondors/pulss"><strong>Pulss</strong></a> <sub><em>(Pulse)</em></sub><br/>
+      ~812 KB native Rust desktop app for live CPU/RAM and open localhost dev ports with instant search and 1-click process kill.
+    </td>
+    <td align="right" width="160">
+      <code>Rust</code> <code>WebView2</code> <code>Desktop</code>
+    </td>
+  </tr>
   <tr>
     <td align="center" width="64">
       <img src="./assets/icons/kadrs.png" width="42" alt="Kadrs"/>
@@ -104,30 +182,6 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
       <code>Chrome MV3</code> <code>Shadow DOM</code>
     </td>
   </tr>
-  <tr>
-    <td align="center" width="64">
-      <img src="./assets/icons/pulss.png" width="42" alt="Pulss"/>
-    </td>
-    <td>
-      <a href="https://github.com/KristofersSondors/pulss"><strong>Pulss</strong></a> <sub><em>(Pulse)</em></sub><br/>
-      ~812 KB native Rust desktop app for live CPU/RAM and open localhost dev ports with instant search and 1-click process kill.
-    </td>
-    <td align="right" width="160">
-      <code>Rust</code> <code>WebView2</code> <code>Desktop</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="64">
-      <img src="./assets/icons/fluxion.png" width="42" alt="Fluxion"/>
-    </td>
-    <td>
-      <a href="https://github.com/KristofersSondors/Fluxion"><strong>Fluxion</strong></a> <sub><em>(1st Place, FinQuest Coopetition 2026)</em></sub><br/>
-      Dynamic 3rd pillar pension prototype built for INDEXO that calculates tailored salary day contributions from monthly income and spending.
-    </td>
-    <td align="right" width="160">
-      <code>React</code> <code>Fintech</code> <code>INDEXO</code>
-    </td>
-  </tr>
 </table>
 
 <br/>
@@ -146,7 +200,7 @@ A personal collection of fast, privacy-first Windows apps designed with a pure, 
 
 - Writing my **Bachelor's thesis**
 - Studying **Machine Learning** and practical local AI models
-- Building fast local-first desktop & systems tools in **Rust**, **TypeScript**, and **Python**
+- Building **AI agent skills**, **GEO tooling**, and fast local-first tools in **Rust**, **TypeScript**, and **Python**
 
 <br/>
 
