@@ -22,8 +22,8 @@
     Full-stack developer that just builds shit he needs.
   </text>
 
-  <!-- Minimalist geometric suite motif on the right -->
-  <g transform="translate(686, 62)">
+  <!-- Minimalist geometric suite motif on the right (7 apps: 4 over 3) -->
+  <g transform="translate(654, 62)">
     <!-- Kadrs dot -->
     <rect x="0" y="0" width="32" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
     <circle cx="16" cy="16" r="5" fill="#EF4444"/>
@@ -39,13 +39,23 @@
     <circle cx="111" cy="21" r="2.5" fill="#22C55E"/>
 
     <!-- Meklē lens -->
-    <rect x="22" y="44" width="32" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
-    <circle cx="37" cy="59" r="5.5" stroke="#F0F6FC" stroke-width="2"/>
-    <line x1="41" y1="63" x2="45" y2="67" stroke="#F0F6FC" stroke-width="2" stroke-linecap="round"/>
+    <rect x="132" y="0" width="32" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+    <circle cx="147" cy="15" r="5.5" stroke="#F0F6FC" stroke-width="2"/>
+    <line x1="151" y1="19" x2="155" y2="23" stroke="#F0F6FC" stroke-width="2" stroke-linecap="round"/>
 
     <!-- Rīts sunrise -->
+    <rect x="22" y="44" width="32" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+    <path d="M31 62 A7 7 0 0 1 45 62 Z" fill="#F59E0B"/>
+    <line x1="29" y1="63" x2="47" y2="63" stroke="#F0F6FC" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Līnija ruler -->
     <rect x="66" y="44" width="32" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
-    <path d="M75 62 A7 7 0 0 1 89 62 Z" fill="#F59E0B"/>
-    <line x1="73" y1="63" x2="91" y2="63" stroke="#F0F6FC" stroke-width="2" stroke-linecap="round"/>
+    <line x1="74" y1="60" x2="90" y2="60" stroke="#FB7185" stroke-width="2" stroke-linecap="round"/>
+    <line x1="74" y1="56" x2="74" y2="64" stroke="#F0F6FC" stroke-width="2" stroke-linecap="round"/>
+    <line x1="90" y1="56" x2="90" y2="64" stroke="#F0F6FC" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Pulss heartbeat -->
+    <rect x="110" y="44" width="32" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+    <polyline points="116,60 121,60 123.5,56 126,65 129,53 131.5,62 133.5,60 136,60" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   </g>
 </svg>
