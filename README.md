@@ -60,9 +60,9 @@ Reusable agent skills and zero-dependency developer CLIs for Claude Code, Cursor
 
 <br/>
 
-### Platforms & Web
+### Platforms, Games & Web
 
-Live web platforms and hackathon builds.
+Live web platforms, hackathon builds, and game prototypes.
 
 <table>
   <tr>
@@ -99,6 +99,18 @@ Live web platforms and hackathon builds.
     </td>
     <td align="right" width="160">
       <code>React</code> <code>Fintech</code> <code>INDEXO</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="64">
+      <img src="./assets/icons/saboteur.svg" width="42" alt="Saboteur: Below the Surface"/>
+    </td>
+    <td>
+      <a href="https://github.com/KristofersSondors/saboteur-below"><strong>Saboteur: Below the Surface</strong></a> <sub><em>(MVP)</em></sub><br/>
+      First-person 3D multiplayer Saboteur game built in Unity 6000.2 (URP / C#) with physical tunnel excavation, full 67-card ruleset, TCP lobbies, bots, and proximity voice chat.
+    </td>
+    <td align="right" width="160">
+      <code>Unity</code> <code>C#</code> <code>Multiplayer</code>
     </td>
   </tr>
 </table>
